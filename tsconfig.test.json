@@ -1,0 +1,14 @@
+{
+  "//": "Compiles the framework-free modules to CommonJS so `node --test` can run them without a bundler.",
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["dom", "esnext"],
+    "module": "commonjs",
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": ".test-build",
+    "rootDir": "src",
+    "types": []
+  },
+  "files": ["src/game/world.ts", "src/game/layouts.ts", "src/lib/event/schedule.ts", "src/lib/discord/mock.ts"]
+}

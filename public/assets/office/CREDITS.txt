@@ -1,0 +1,9 @@
+Office art used in Discord Gather
+
+- Office Pixel Art (Free) v1.0 by Imersa Studios - https://imersastudios.itch.io/office-pixel-art
+  Used: the 3 floor tiles (wood, grey carpet, vinyl), scaled to 16 px.
+  Licence: credit required; the assets may ship only inside this project, not be redistributed on their own.
+- "Office Furniture Pixel Art" pack (16 px furniture: desks, chairs, sofas, shelves, plants, wall decor...).
+- "Pixel Life - Desk Essentials" pack (monitor, mug, papers, extinguisher, brick and tile textures...).
+  These two packs came without a licence file: check their store page before publishing.
+- Characters and small props: Kenney (CC0), see ../KENNEY_LICENSE.txt

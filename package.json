@@ -1,0 +1,26 @@
+{
+  "name": "discord-gather",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "next build",
+    "start": "node server.mjs --prod",
+    "typecheck": "tsc --noEmit",
+    "export:discord": "node scripts/export-discord.mjs",
+    "dev:next": "next dev",
+    "test": "tsc -p tsconfig.test.json && node --test \"tests/*.test.mjs\"",
+    "loadtest": "node scripts/loadtest.mjs"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.7.0"
+  }
+}
